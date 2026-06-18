@@ -1,0 +1,205 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+.text-break{
+    display: block;
+}
+header{
+    background-color: blueviolet;
+   
+}
+
+.container{
+    width:80%;
+    margin: 0px auto;
+    /* background-color: blueviolet; */
+}
+.header-wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0px;
+}
+.header-wrapper h2{
+    font-size: 24px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.header-wrapper nav{
+    display: flex;
+    gap:20px;
+}
+.header-wrapper nav a{
+    color:#fff;
+    font-size: 20px;
+}
+
+/* banner */
+.banner{
+    padding: 100px 0px;
+}
+.banner-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.banner-wrapper >div{
+    width:50%;
+}
+.banner-wrapper h1{
+    font-size: 38px;
+    font-weight: 600;
+}
+.banner-wrapper p{
+    margin: 30px 0px;
+    line-height: 30px;
+    color: #505050;
+}
+.btn{
+    display: flex;
+    gap:30px;
+    align-items: center;
+}
+.btn a:first-child{
+    background-color: #FFA92c;
+    padding: 15px 30px;
+    color:#fff;
+    border-radius: 15px;
+    font-weight: 600;
+}
+.btn a:last-child{
+    color: #14121F;
+    font-weight: 600;
+}
+/* the jobs */
+.the-jobs{
+    padding:100px 0px;
+}
+.the-jobs h2{
+    margin-bottom: 30px;
+}
+.the-jobs-wrapper{
+    display: flex;
+    gap:20px;
+}
+.the-jobs-wrapper>div{
+    padding:30px;
+    color:#fff;
+    border-radius: 15px;
+}
+.the-jobs-wrapper > div > span{
+    display: inline-block;
+    margin: 10px 0px;
+}
+.the-jobs-wrapper > div img,
+.the-jobs-wrapper > div h4{
+    margin-bottom: 10px;
+}
+.the-jobs-wrapper> div > p{
+    margin-bottom: 15px;
+}
+.the-jobs-wrapper > div >div{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.the-jobs-wrapper > div > div a{
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: transparent;
+    transition: all .30s;
+}
+.the-jobs-wrapper > div > div a:hover{
+    background-color: #FFA92C;
+    color: #333333;
+}
+.the-jobs-wrapper > div:nth-child(1){
+    background-color: #0C445C;
+}
+.the-jobs-wrapper > div:nth-child(2){
+    background-color: #5B2C98;
+}
+.the-jobs-wrapper > div:nth-child(3){
+    background-color: #7F3219;
+}
+
+/* footer */
+footer{
+    background-color: #8b8383;
+    padding: 20px 0px;
+}
+footer p{
+    font-size: 20px;
+    text-align: center;
+}
+@media only screen and (min-width: 1200px){
+    .banner-wrapper h1{
+        font-size: 48px;
+    }
+}
+@media only screen and (max-width: 1200px) {
+
+    .the-jobs-wrapper> div > div a,
+    .the-jobs-wrapper> div > div span{
+        font-size: 10px;
+    }
+
+}
+
+
+
+@media only screen and (max-width:992px){
+    .banner-wrapper{
+        flex-direction: column;
+        gap:30px;
+    }
+    .banner-wrapper > div{
+        width:100%;
+    }
+    .banner-wrapper > div:first-child{
+        text-align: center;
+    }
+    .btn{
+        justify-content: center;
+       
+    }
+    .the-jobs-wrapper{
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .the-jobs-wrapper> div:nth-child(1),
+    .the-jobs-wrapper> div:nth-child(2){
+        width: 48%;
+    }
+
+    .the-jobs-wrapper> div:nth-child(3){
+        width: 100%;
+        margin-top: 30px;
+    }
+
+}
+@media only screen and (max-width:768px){
+    .header-wrapper{
+        flex-direction: column;
+        text-align: center;
+        gap:20px;
+    }
+    .header-wrapper nav{
+        justify-content: center;
+    }
+    .text-break{
+        display: inline;
+    }
+    .the-jobs-wrapper > div:nth-child(1),
+    .the-jobs-wrapper > div:nth-child(2),
+    .the-jobs-wrapper > div:nth-child(3){
+        width: 100%;
+        margin-top: 30px;
+    }
+}
